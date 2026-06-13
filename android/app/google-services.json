@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "492149363737",
+    "project_id": "gymapp-eeaa2",
+    "storage_bucket": "gymapp-eeaa2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:492149363737:android:69fd0b7b9025661ef58688",
+        "android_client_info": {
+          "package_name": "com.gym.gymtrapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2RVW1UCwgBKHW02G4FUvbNM5f8gl38ZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
